@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# JavaScript / React
+frontend/node_modules/
+frontend/dist/
+
+# Database
+budget.db
+
+# Ignorovat všechna node_modules v projektu
+node_modules/
+frontend/node_modules/
+
+# Ignorovat Python virtuální prostředí a cache
+venv/
+__pycache__/
+*.pyc
+
+# Ignorovat databázi a lokální soubory
+budget.db
+.env
